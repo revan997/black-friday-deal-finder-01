@@ -18,6 +18,15 @@ import { buildDossier } from './vendor/makefun-frontend.ts';
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Preflight: the hand-in is broken without the site itself and its screenshots,
+// so fail loudly here instead of handing in an empty output directory.
+if (!existsSync(join(here, 'app', 'index.html'))) {
+  throw new Error('Bargain Board hand-in is incomplete: app/index.html is missing');
+}
+if (!existsSync(join(here, 'screenshots'))) {
+  throw new Error('Bargain Board hand-in is incomplete: screenshots/ is missing');
+}
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'app'), join(out, 'app'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
