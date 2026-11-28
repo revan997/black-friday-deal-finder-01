@@ -51,7 +51,7 @@ export const deals = [
     "title": "Amazon Echo Dot (2026 model)",
     "url": "https://www.amazon.com/s?k=Echo+Dot+2026",
     "verdict": "strong deal",
-    "verdictEvidence": "50% off the $99.99 list; price read on Amazon's own page on Nov 24.",
+    "verdictEvidence": "50% off the $99.99 list; price checked Nov 28 via HomeAutomationWeekly smart home deals.",
     "was": 99.99
   },
   {
@@ -64,7 +64,7 @@ export const deals = [
     "title": "Ring Wired Doorbell 2K (newest model)",
     "url": "https://www.amazon.com/s?k=Ring+Wired+Doorbell+2K",
     "verdict": "strong deal",
-    "verdictEvidence": "50% off the $79.99 typical price; price read on Amazon's own page on Nov 24.",
+    "verdictEvidence": "50% off the $79.99 typical price; price checked Nov 28 via HomeAutomationWeekly smart home deals.",
     "was": 79.99
   },
   {
@@ -127,7 +127,7 @@ export const deals = [
     "source": "Best Buy product page",
     "store": "Best Buy",
     "title": "HP OmniBook 5 14-inch 2K OLED Touchscreen Laptop",
-    "url": "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-256gb-ssd-starlit-blue/J3KSW748W6/sku/6690110?ref=166_625&loc=SOC_1692337_36902866_459898787",
+    "url": "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-256gb-ssd-starlit-blue/J3KSW748W6/sku/6690110",
     "verdict": "strong deal",
     "verdictEvidence": "44% off the $799.99 comparable value; Best Buy doorbuster, deal ends Nov 28.",
     "was": 799.99
